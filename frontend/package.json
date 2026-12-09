@@ -30,7 +30,7 @@
     "@vueuse/core": "^15.1.0",
     "axios": "^1.22.0",
     "countries-and-timezones": "^3.11.0",
-    "date-holidays": "^3.39.2",
+    "date-holidays": "^4.0.1",
     "pinia": "^4.1.0",
     "vue": "^3.5.47",
     "vue-i18n": "^11.4.25",
